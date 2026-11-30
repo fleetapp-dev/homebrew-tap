@@ -1,6 +1,6 @@
 cask "fleet-app" do
-  version "1.9.1"
-  sha256 "aabe1390f485907e750a65ff52fe7394c6d6eb8f50e6b90fd5e1b53db60ab962"
+  version "1.10.0"
+  sha256 "cb593317a3f8ad4652835d0b184291d0663a460d99bcdf3a1a3985cee08c5e7a"
 
   url "https://github.com/fleetapp-dev/fleet/releases/download/v#{version}/Fleet-v#{version}.zip"
   name "Fleet"
